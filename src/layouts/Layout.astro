@@ -1,0 +1,6 @@
+---
+import '../styles/global.css';
+import {Navigation,Footer} from '../components/Shell';
+const {title,description='Fizjoterapia, terapia manualna i rehabilitacja. Poznaj gabinet VERDE FIZJO — demonstracyjna strona kliniki.'}=Astro.props;
+---
+<!doctype html><html lang="pl"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content={description}/><meta name="theme-color" content="#F3F8F5"/><link rel="icon" type="image/svg+xml" href="/favicon.svg"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/><title>{title} | VERDE FIZJO</title></head><body><a class="skip" href="#main">Przejdź do treści</a><Navigation client:load path={Astro.url.pathname}/><main id="main"><slot/></main><Footer client:load/></body></html>

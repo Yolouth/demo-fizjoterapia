@@ -1,0 +1,5 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {Hero,Explorer,Timeline,Prices,People} from '../components/Home';
+---
+<Layout title="Fizjoterapia i rehabilitacja"><Hero client:load/><Explorer client:visible/><Timeline/><Prices client:visible/><People client:visible/></Layout>
