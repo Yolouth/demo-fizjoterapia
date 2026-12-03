@@ -1,1 +1,68 @@
 .ad-shell,.ad-login{background:var(--mist);min-height:100dvh;color:var(--ink)}.ad-login{display:grid;place-items:center;padding:24px}.ad-login-card{width:min(100%,460px);background:white;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,42px);box-shadow:0 16px 70px #153c2b0c;display:grid;gap:17px}.ad-login-card h1{font-size:32px}.ad-login-card form{display:grid;gap:14px}.ad-demo{padding:16px;background:var(--mist);border:1px solid var(--line);border-radius:12px}.ad-demo p{font-size:13px;margin:5px 0 12px}.ad-shell{display:grid;grid-template-columns:264px minmax(0,1fr)}.ad-sidebar{height:100dvh;position:sticky;top:0;display:flex;flex-direction:column;background:white;border-right:1px solid var(--line);padding:25px 16px;gap:24px;overflow:auto}.ad-brand{display:flex;align-items:center;gap:12px;padding:0 4px}.ad-brand strong{font-size:15px;display:block;letter-spacing:.06em}.ad-brand small,.ad-sidebar nav small{display:block;color:var(--slate);font-size:11px}.ad-nav-label{font-size:10px;color:var(--slate);letter-spacing:.12em;font-weight:700;padding:0 10px}.ad-sidebar nav{display:grid;gap:6px}.ad-sidebar nav button{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid transparent;padding:12px 10px;border-radius:12px;color:var(--slate);width:100%;line-height:1.35}.ad-sidebar nav button svg{flex-shrink:0}.ad-sidebar nav button strong{font-size:13px;color:var(--ink);display:block}.ad-sidebar nav button.active{background:var(--green);color:white}.ad-sidebar nav button.active strong,.ad-sidebar nav button.active small{color:white}.ad-sidebar nav button:not(.active):hover{background:var(--mist)}.ad-sidebar-bottom{margin-top:auto;display:grid;gap:12px;padding:10px 4px}.ad-sidebar-bottom p{font-size:12px}.ad-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px;padding:14px 30px;border-bottom:1px solid var(--line);background:white}.ad-top>span{font-weight:600;font-size:14px}.ad-top>div,.ad-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.ad-main{max-width:1480px;margin:0 auto;padding:30px;min-width:0}.ad-heading{margin-bottom:26px}.ad-heading h1{font-size:clamp(26px,3vw,40px);margin:8px 0}.ad-heading p{font-size:14px}.ad-stack{display:grid;gap:20px;min-width:0}.ad-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.4vw,25px);min-width:0}.ad-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:20px;flex-wrap:wrap}.ad-panel h2,.ad-patient-heading h2{font-size:21px}.ad-panel-head p{font-size:13px;margin-top:5px}.ad-panel h3{font-size:15px}.ad-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:8px;min-height:39px;padding:9px 13px;font-size:12px;font-weight:650;line-height:1.3;border:1px solid var(--line);background:white;color:var(--green);text-align:center}.ad-btn:hover{background:var(--sage)}.ad-btn.primary{background:var(--green);color:white;border-color:var(--green)}.ad-btn.primary:hover{background:var(--green-dark)}.ad-btn.danger{color:#a13a38;border-color:#ead0cd}.ad-btn.danger:hover{background:#fff0ed}.ad-btn svg{flex:none}.ad-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.ad-kpis>div{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;display:grid;gap:5px}.ad-kpis small{font-size:12px;color:var(--slate)}.ad-kpis strong{font-size:clamp(22px,3vw,32px);color:var(--green);line-height:1.3}.ad-kpis strong span{font-size:15px;font-weight:500}.ad-filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin-bottom:20px}.ad-search{display:flex!important;align-items:center!important;gap:8px;flex:1;min-width:220px;color:var(--green);border:1px solid var(--line);border-radius:9px;padding:0 10px;background:white}.ad-search input{border:0!important;padding:10px 2px!important;width:100%;min-width:0}.ad-shell input:not([type=checkbox]),.ad-shell select,.ad-shell textarea,.ad-login input{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 11px;background:white;color:var(--ink);font:inherit;font-size:14px;min-width:0}.ad-filters>select{width:auto;max-width:100%}.ad-field{display:grid;gap:6px;margin-bottom:12px;font-size:13px;font-weight:600;color:var(--ink)}.ad-filters .ad-field{margin:0}.ad-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}.ad-check{display:flex;align-items:center;gap:9px;font-weight:500;font-size:14px;margin:12px 0}.ad-check input{accent-color:var(--green);width:18px;height:18px}.ad-actions{margin-top:13px}.ad-badge{display:inline-flex;width:fit-content;align-items:center;font-weight:600;font-size:11px;padding:5px 9px;border-radius:100px;background:var(--sage);color:var(--green-dark);white-space:normal}.ad-badge.pending{background:#fff3d7;color:#835811}.ad-badge.cancelled{background:#fcebea;color:#9b3535}.ad-badge.completed{background:#e9eef2;color:#45576b}.ad-table-wrap{overflow-x:auto}.ad-panel table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}.ad-panel th{font-size:11px;letter-spacing:.04em;color:var(--slate);background:var(--mist);padding:12px;font-weight:650;text-align:left}.ad-panel td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:middle}.ad-panel td small{display:block;color:var(--slate);margin-top:4px}.ad-panel td .ad-btn{margin:2px}.ad-link{color:var(--green);font-weight:700;display:inline-flex;align-items:center;gap:6px;text-align:left}.ad-link:hover{text-decoration:underline}.ad-empty{padding:24px;text-align:center;background:var(--mist);border-radius:10px;font-size:14px}.ad-patient-heading{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.ad-patient-heading>div:nth-child(2){flex:1}.ad-patient-heading p{font-size:13px;overflow-wrap:anywhere}.ad-avatar{width:56px;height:56px;flex:none;display:grid;place-items:center;background:var(--sage);color:var(--green);border-radius:50%;font-size:20px;font-weight:700}.ad-inline-form{padding:16px;border:1px solid var(--line);background:var(--mist);border-radius:12px;margin-bottom:16px}.ad-log article,.ad-appointments article,.ad-service-list article{padding:17px 0;border-bottom:1px solid var(--line)}.ad-log article:last-child,.ad-appointments article:last-child,.ad-service-list article:last-child{border-bottom:0}.ad-log article>div:first-child{display:flex;align-items:center;gap:10px;margin-bottom:8px}.ad-log p,.ad-note{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}.ad-log small,.ad-appointment-top small,.ad-appointment-details small,.ad-service-list small{font-size:12px;color:var(--slate)}.ad-pain-chart{display:grid;gap:9px;margin:0 0 20px}.ad-pain-chart>div{display:grid;grid-template-columns:92px minmax(0,1fr) 45px;gap:12px;align-items:center;font-size:12px}.ad-bar-track{height:12px;border-radius:20px;background:var(--sage);overflow:hidden}.ad-bar-track>div{height:100%;background:var(--green);border-radius:20px}.ad-appointment-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.ad-appointment-top p{font-size:13px;overflow-wrap:anywhere}.ad-appointment-details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:12px 0}.ad-appointment-details strong{display:block;font-size:13px}.ad-service-list article{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.ad-service-list article>div{flex:1;min-width:200px}.ad-service-list p{font-size:13px}.ad-days{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.ad-days button{padding:10px 15px;border:1px solid var(--line);border-radius:8px;color:var(--slate);background:white;font-size:13px}.ad-days button.active{background:var(--green);color:white;border-color:var(--green)}.ad-subhead{margin-top:14px}.ad-muted{font-size:12px}.ad-error{color:#a13a38;font-size:13px;margin:10px 0}.ad-toast{display:flex;align-items:center;gap:10px;background:var(--sage);border:1px solid var(--line);border-radius:10px;color:var(--green-dark);padding:12px 16px;margin-bottom:18px;font-size:14px}.ad-toast button{margin-left:auto}.ad-menu,.ad-close,.ad-backdrop{display:none}.public-announcement{background:#0f766e;color:white;text-align:center;font-size:13px;padding:8px 16px;font-weight:600;overflow-wrap:anywhere}.ad-login-card .ad-btn{width:100%}@media(max-width:1023px){.ad-shell{display:block}.ad-sidebar{display:none;position:fixed;inset:0 auto 0 0;width:min(310px,86vw);z-index:51;box-shadow:0 0 50px #0002}.ad-sidebar.open{display:flex}.ad-backdrop{display:block;position:fixed;inset:0;background:#0f172a66;z-index:50}.ad-menu,.ad-close{display:inline-flex;align-items:center;justify-content:center;padding:8px}.ad-close{margin-left:auto}.ad-top{padding:12px 18px}.ad-main{padding:22px}.ad-top>span{flex:1}}@media(max-width:639px){.ad-main{padding:16px}.ad-top{flex-wrap:wrap}.ad-top>div{width:100%}.ad-top>div>*{flex:1}.ad-kpis{grid-template-columns:1fr;gap:8px}.ad-kpis>div{padding:13px;grid-template-columns:1fr auto;align-items:center}.ad-form-grid{grid-template-columns:1fr}.ad-appointment-details{grid-template-columns:repeat(2,minmax(0,1fr))}.ad-panel{padding:15px}.ad-panel h2{font-size:19px}.ad-filters>select,.ad-filters .ad-field{width:100%}.ad-panel table{min-width:600px}.ad-service-list article>div{flex-basis:100%}.ad-patient-heading>div:nth-child(2){min-width:180px}.ad-pain-chart>div{grid-template-columns:78px minmax(0,1fr) 40px;gap:8px}.ad-login-card h1{font-size:27px}}
+
+.ad-shell,
+.ad-login,
+.ad-login-card,
+.ad-field,
+.ad-table-wrap,
+.ad-top > *,
+.ad-appointment-top > *,
+.ad-toast > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ad-appointment-top,
+.ad-log article > div:first-child {
+  flex-wrap: wrap;
+}
+
+.ad-search {
+  flex: 1 1 220px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ad-sidebar {
+  overflow-x: clip;
+  overflow-y: auto;
+}
+
+.ad-shell input:not([type=checkbox]),
+.ad-shell select,
+.ad-shell textarea,
+.ad-login input {
+  max-width: 100%;
+}
+
+@supports (overflow: clip) {
+  .ad-main.overflow-x-hidden,
+  .ad-login.overflow-x-hidden {
+    overflow-x: clip;
+  }
+}
+
+@media (max-width: 767px) {
+  .ad-shell input:not([type=checkbox]),
+  .ad-shell select,
+  .ad-shell textarea,
+  .ad-login input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 639px) {
+  .ad-kpis,
+  .ad-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ad-kpis > div {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .ad-service-list article > div,
+  .ad-patient-heading > div:nth-child(2) {
+    min-width: 0;
+  }
+}

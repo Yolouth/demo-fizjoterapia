@@ -14,3 +14,119 @@
 .booking-specialist-photo{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
 .specialist-list .radio-row:has(.booking-specialist-photo){grid-template-columns:20px 46px minmax(0,1fr)}
 @media(max-width:639px){.specialist-list .radio-row:has(.booking-specialist-photo){grid-template-columns:18px 38px minmax(0,1fr)}.booking-specialist-photo{width:38px;height:38px}}
+
+/* Keep sticky elements attached to the viewport in browsers that support clip. */
+@supports (overflow: clip) {
+  body.overflow-x-hidden,
+  #main.overflow-x-hidden {
+    overflow-x: clip;
+  }
+}
+
+body {
+  overflow-wrap: anywhere;
+}
+
+.brand,
+.btn,
+.tag,
+.drawer,
+.map-pin,
+.booking-summary > *,
+.wizard-heading > *,
+.wizard-top > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.brand img,
+.btn svg,
+.tag svg,
+.map-pin svg,
+.wizard-top svg {
+  flex: none;
+}
+
+.nav-inner > .brand,
+.drawer .brand {
+  flex: 0 1 auto;
+}
+
+.drawer {
+  overflow-y: auto;
+  overflow-x: clip;
+}
+
+.hero,
+.detail-columns,
+.specialist-list,
+.date-time,
+.form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.explorer {
+  grid-template-columns: 340px minmax(0, 1fr);
+}
+
+.inquiry form {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.map-pin {
+  max-width: calc(100% - 24px);
+  white-space: normal;
+}
+
+.wizard-heading,
+.wizard-top {
+  flex-wrap: wrap;
+}
+
+.service-duration {
+  white-space: normal;
+}
+
+@media (max-width: 1023px) {
+  .explorer {
+    grid-template-columns: 270px minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .detail-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero,
+  .explorer,
+  .timeline,
+  .reviews,
+  .contact-grid,
+  .date-time,
+  .specialist-list,
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tab-list,
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-grid input:not([type=checkbox]),
+  .form-grid textarea,
+  .inquiry input,
+  .inquiry textarea {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 639px) {
+  .bio-banner,
+  .detail-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
